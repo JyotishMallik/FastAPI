@@ -1,0 +1,7 @@
+1. python3 -m venv fastapi-env
+2. fastapi-env/Scripts/activate
+3. pip install fastapi
+4. pip install uvicorn[standard]
+5. uvicorn main:app --reload
+6. git init
+7. git commit -m "learning fastapi"
