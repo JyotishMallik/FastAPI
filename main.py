@@ -11,11 +11,11 @@ def index():
 def about():
     return {"message": "This is the about page."}
 
-# class Item(BaseModel):
-#     name: str
-#     price: float
-#     description: str | None = None
+class Item(BaseModel):
+    name: str
+    price: float
+    description: str | None = None
 
-# @app.post("/items/")
-# def create_item(item: Item):
-#     return item
+@app.post("/items/")
+def create_item(item: Item):
+    return item

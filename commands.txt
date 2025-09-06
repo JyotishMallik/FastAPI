@@ -4,4 +4,6 @@
 4. pip install uvicorn[standard]
 5. uvicorn main:app --reload
 6. git init
-7. git commit -m "learning fastapi"
+7. git add .
+8. git commit -m "learning fastapi"
+9. pip install -r requirements.txt
